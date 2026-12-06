@@ -1,0 +1,53 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "6ceb689d690eced73513",
+  "position": {
+    "x": 60.86956521739131,
+    "y": 65.21739130434783,
+    "z": 0,
+    "height": 630.4347826086957,
+    "width": 1159.4202898550725,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "htmlContent443BE3AD55E043BF878BED274D3A6855",
+    "query": {
+      "queryState": {
+        "content": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MESURES"
+                    }
+                  },
+                  "Property": "Titres Matrix HTML"
+                }
+              },
+              "queryRef": "MESURES.Titres Matrix HTML",
+              "nativeQueryRef": "Publications Matrix HTML"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

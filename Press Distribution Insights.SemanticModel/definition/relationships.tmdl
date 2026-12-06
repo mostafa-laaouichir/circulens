@@ -1,0 +1,76 @@
+relationship a815499c-a05e-4bf6-9e20-0215a53f9724
+	joinOnDateBehavior: datePartOnly
+	fromColumn: SAHAFA.date_ramassage
+	toColumn: LocalDateTable_9c473c25-c7f3-431f-bd2f-7f5e90b2aa69.Date
+
+relationship 7cd1be79-f80f-f8a1-e48d-2e3d17a0f27d
+	crossFilteringBehavior: bothDirections
+	toCardinality: many
+	fromColumn: SAHAFA.ORIGINE
+	toColumn: BUDGET_2026.ORIGINE
+
+relationship 9b57d03a-d97f-409f-8a61-1e027869a910
+	joinOnDateBehavior: datePartOnly
+	fromColumn: CALENDRIER.Date
+	toColumn: LocalDateTable_f33556a7-d0dd-4652-af6f-a96f64334391.Date
+
+relationship 0529a8fc-e53b-2dfd-7efc-75aa6d55a4e1
+	fromColumn: SAHAFA.date_piece
+	toColumn: CALENDRIER.Date
+
+relationship a995cf70-7ccf-3847-fa3b-e8ce876549f2
+	fromColumn: BUDGET_2026.Date
+	toColumn: CALENDRIER.Date
+
+relationship 66e13368-1b68-405b-b5c7-20da693666f4
+	joinOnDateBehavior: datePartOnly
+	fromColumn: CALENDRIER.FinDeMois
+	toColumn: LocalDateTable_e9a1b476-ee44-461f-a852-07a5d7485a1c.Date
+
+relationship a0af12a5-ed01-19c5-cf2b-3091bc66cd44
+	fromColumn: BUDGET_MODERN_TRADE.'Date '''''''
+	toColumn: CALENDRIER.Date
+
+relationship 2ea42c63-db9f-3aea-a37e-c717540e512d
+	crossFilteringBehavior: bothDirections
+	toCardinality: many
+	fromColumn: SAHAFA.Modern_trade
+	toColumn: BUDGET_MODERN_TRADE.MODERN_TRADE
+
+relationship dfb7c369-c84b-abcc-1d85-e57731a82fdb
+	fromColumn: SAHAFA.agence
+	toColumn: Agences.agence
+
+relationship 74887ed9-eaac-af18-f712-6c0ad115b6f4
+	isActive: false
+	toCardinality: many
+	fromColumn: SAHAFA.type_produit
+	toColumn: BUDGET_2026.CATEGORIE
+
+relationship e328678e-c936-bc83-0a06-9baf57b32200
+	crossFilteringBehavior: bothDirections
+	toCardinality: many
+	fromColumn: SAHAFA.ORIGINE
+	toColumn: CA_2025.ORIGINE
+
+relationship 243e7880-692e-0085-0f69-2c01d1753950
+	isActive: false
+	crossFilteringBehavior: bothDirections
+	toCardinality: many
+	fromColumn: SAHAFA.type_produit
+	toColumn: CA_2025.CATEGORIE
+
+relationship fcec75f4-da40-157d-f45a-a9a6ad4eaf39
+	fromColumn: CA_MODERN_TRADE.'Date '''''''
+	toColumn: CALENDRIER.Date
+
+relationship 9116d36d-1b9d-167f-9d4f-f1153cfc871f
+	crossFilteringBehavior: bothDirections
+	toCardinality: many
+	fromColumn: CA_MODERN_TRADE.MODERN_TRADE
+	toColumn: SAHAFA.Modern_trade
+
+relationship 2761b663-4acf-4d96-a5ae-ebcf73d6bbd4
+	fromColumn: SAHAFA.TITRE
+	toColumn: DIM_TITRES.TITRE
+

@@ -1,0 +1,18 @@
+Power BI report custom visual
+The report packages HTML Content for Power BI, by Daniel Marsh-Patrick.
+Project and license: https://github.com/dm-p/powerbi-visuals-html-content
+
+Landing photograph
+The source report references a Pexels photograph at:
+https://images.pexels.com/photos/29556470/pexels-photo-29556470.jpeg
+The photograph is an illustrative design asset, not operational data.
+Pexels license: https://www.pexels.com/license/
+
+Publication and agency reference names
+Publication and agency names are retained reference labels. All displayed
+customer identities, operational transactions, quantities and financial results
+are synthetic. No affiliation with or endorsement by those entities is implied.
+Original publication artwork URLs are retained for identification. Logos and
+artwork belong to their respective publishers; their inclusion does not grant
+a license to reuse those assets separately. They are loaded from external
+sources rather than redistributed as downloaded image files.

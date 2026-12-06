@@ -1,0 +1,102 @@
+table CALENDRIER
+	lineageTag: 011236eb-abb2-4576-8541-ecde1f061917
+
+	column Date
+		formatString: Short Date
+		lineageTag: b8a1836a-50be-4428-832a-b917a4e2e1f2
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+		variation Variation
+			isDefault
+			relationship: 9b57d03a-d97f-409f-8a61-1e027869a910
+			defaultHierarchy: LocalDateTable_f33556a7-d0dd-4652-af6f-a96f64334391.'Hiérarchie de dates'
+
+		annotation SummarizationSetBy = Automatic
+
+	column Année
+		formatString: 0
+		lineageTag: 0f4824a4-290d-4087-8a53-808bc3b97137
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Année]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Mois
+		formatString: 0
+		lineageTag: 4b7c00bf-566f-44ea-9f74-074458522d0f
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Mois]
+
+		annotation SummarizationSetBy = Automatic
+
+	column FinDeMois
+		formatString: Short Date
+		lineageTag: 7d052aa5-29b5-4c16-b988-6ca94f166a04
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [FinDeMois]
+
+		variation Variation
+			isDefault
+			relationship: 66e13368-1b68-405b-b5c7-20da693666f4
+			defaultHierarchy: LocalDateTable_e9a1b476-ee44-461f-a852-07a5d7485a1c.'Hiérarchie de dates'
+
+		annotation SummarizationSetBy = Automatic
+
+	column NuméroSemaine
+		formatString: 0
+		lineageTag: f4c654ce-dcec-48e6-9506-695983d815bf
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [NuméroSemaine]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Lettre mois' =
+			
+			SWITCH(
+			    CALENDRIER[Mois],
+			    1, "J",
+			    2, "F",
+			    3, "M",
+			    4, "A",
+			    5, "M" & UNICHAR(8201),
+			    6, "J" & UNICHAR(8202),
+			    7, "J" & UNICHAR(8201),
+			    8, "A" & UNICHAR(8201),
+			    9, "S",
+			    10, "O",
+			    11, "N",
+			    12, "D"
+			)
+		lineageTag: 50eadaa4-c65a-4450-be29-f425ab3d3fd2
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column Records = "1"
+		lineageTag: a8b35e1e-aeeb-4030-8a92-df1bbe6b07af
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition CALENDRIER = calculated
+		mode: import
+		source = ```
+				
+				ADDCOLUMNS(
+				    CALENDAR(DATE(2024,1,1), DATE(2026,12,31)),
+				    "Année", YEAR([Date]),
+				    "Mois", MONTH([Date]),
+				    "FinDeMois", EOMONTH([Date], 0),
+				    "NuméroSemaine", WEEKNUM([Date], 2)  // 2 signifie que la semaine commence le lundi
+				)
+				
+				```
+
+	annotation PBI_Id = 79c33136f5d342a68f5218863ca3779e
+

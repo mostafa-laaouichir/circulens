@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "embeddedPayloadsMatchCsv": true,
+  "independentDecimalTotals": {
+    "revenue2026": 10043489.11,
+    "revenue2025Comparable": 9455387.53,
+    "unitsSold2026": 864739,
+    "unitsSupplied2026": 1289351,
+    "customersServed2026": 240,
+    "budgetThroughOctober": 11744912.74
+  },
+  "retainedPublicationNames": 27,
+  "retainedAgencyNames": 24,
+  "syntheticCustomerKeys": 240,
+  "circulationArithmetic": "passed",
+  "liveSqlConnections": 0,
+  "reportPages": 6
+}

@@ -1,0 +1,80 @@
+table Agences
+	isHidden
+	lineageTag: 7f8c32fb-35f5-43f7-b00d-47667d9ac0ed
+
+	measure 'Ecart'' %' = DIVIDE([CA 2026] - [Budget_cumulé_2026], [Budget_cumulé_2026], 0)
+		formatString: 0.0\ %;-0.0\ %;0.0\ %
+		isHidden
+		lineageTag: f672ba88-3b63-47a1-bb80-818e667cd126
+
+	measure 'Clients non servis' = CALCULATE(DISTINCTCOUNT(SAHAFA[client]), SAHAFA[VENTES] = 0, SAHAFA[Annee] = 2026)
+		formatString: 0
+		lineageTag: 94b7745b-e301-4a38-8b1b-c6cf1f3f45bc
+
+	column agence
+		isHidden
+		lineageTag: 135882b1-ef84-4ca5-b82f-0669820f802c
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: SAHAFA[agence]
+
+		annotation SummarizationSetBy = Automatic
+
+	column CA = ```
+			CALCULATE(
+			    SUM(SAHAFA[montant_net]),
+			    SAHAFA[Annee] = 2026
+			) 
+			
+			```
+		isHidden
+		formatString: #,0
+		lineageTag: 7b1d425c-a988-462e-a4f1-53ef4344b07d
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column Poids = Agences[CA] / SUM(Agences[CA])
+		isHidden
+		formatString: 0.0\ %;-0.0\ %;0.0\ %
+		lineageTag: a543f2c7-d3ef-4ea5-8d65-7d2d5c4c8cf4
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column Budget = ([Budget_cumulé_2026] * Agences[Poids])
+		isHidden
+		formatString: #,0
+		lineageTag: 7754f21c-a5e6-4177-8f8b-e1774fdde902
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column Ecart = ```
+			(Agences[CA] - Agences[Budget]) 
+			
+			```
+		isHidden
+		formatString: #,0
+		lineageTag: c85b7fb9-6eb8-45c3-a42a-fb0343def8dd
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Ecart %' = ```
+			(Agences[CA] - Agences[Budget]) / Agences[Budget]
+			
+			```
+		isHidden
+		formatString: 0.00\ %;-0.00\ %;0.00\ %
+		lineageTag: 7cf4d15a-88c8-40e2-9fa3-db676be904f5
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Agences = calculated
+		mode: import
+		source = DISTINCT(SAHAFA[agence])
+
+	annotation PBI_Id = c80a7c7c6dad4101854deb136ab1f41f
+

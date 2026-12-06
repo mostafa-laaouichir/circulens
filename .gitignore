@@ -1,0 +1,11 @@
+**/.pbi/
+**/.platform
+**/DAXQueries/
+**/TMDLScripts/
+*.pbix
+*.abf
+*.log
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db

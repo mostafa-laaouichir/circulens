@@ -1,0 +1,17 @@
+// Run after refreshing the independent public demonstration.
+// Expected totals are independently aggregated from the CSVs by validate_project.py.
+EVALUATE
+ROW(
+    "Revenue 2026", [CA 2026],
+    "Expected Revenue", 10043489.11,
+    "Comparable Revenue 2025", [CA 2025 (même période)],
+    "Expected Comparable", 9455387.53,
+    "Units Sold", [QV cumulée 26],
+    "Expected Units", 864739,
+    "Copies Supplied", [Qté fournie 26],
+    "Expected Supplied", 1289351,
+    "Customers Served", [Clients servis 26],
+    "Expected Customers", 240,
+    "Budget through October", [Budget_cumulé_2026],
+    "Expected Budget", 11744912.74
+)

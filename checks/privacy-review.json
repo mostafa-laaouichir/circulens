@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "customerSelectionStatesRemoved": true,
+  "operationalCustomerAndRetailNamesRemaining": 0,
+  "sourceLinguisticMetadataExcluded": true,
+  "data": "independently generated synthetic facts",
+  "retainedReferenceDimensions": [
+    "publication names",
+    "agency names"
+  ],
+  "operationalCustomerNamesRemaining": 0,
+  "operationalCustomerCodesRemaining": 0,
+  "originalWireframesUnchanged": true,
+  "cachedModelsAndAdHocQueriesExcludedFromPackage": true
+}

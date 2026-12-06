@@ -1,0 +1,33 @@
+{
+  "seed": 20261206,
+  "classification": "synthetic customers, transactions, amounts and quantities; retained publication and agency names",
+  "reportDate": "2026-10-03",
+  "rows": {
+    "SAHAFA": 46152,
+    "CA_2025": 24,
+    "BUDGET_2026": 24,
+    "CA_MODERN_TRADE": 36,
+    "BUDGET_MODERN_TRADE": 36,
+    "TABLE DE CORRESPONDANCE V2": 27,
+    "IMAGES": 27,
+    "CLIENTS_MODERN_TRADE": 30
+  },
+  "totals": {
+    "revenue2026": 10043489.11,
+    "revenue2025Comparable": 9455387.53,
+    "unitsSold2026": 864739,
+    "unitsSupplied2026": 1289351,
+    "customersServed2026": 240,
+    "budgetThroughOctober": 11744912.74
+  },
+  "files": {
+    "BUDGET_2026.csv": "3dd34bb45953c3be2d68a7c1fd8b5ebe1351e78c1cda6716f9fa9ddf3d58107b",
+    "BUDGET_MODERN_TRADE.csv": "eeac98572ffef21ddbb30c471b73f670195b2b6cbb59af44d765cb88d0eaf6b3",
+    "CA_2025.csv": "5b7d19102bba34aae319116dc66f61f5fb14512937783c397f64d41e91225871",
+    "CA_MODERN_TRADE.csv": "d9c79bc471e579070de803037bdf34ddc184de7b83b635b528ebd965073c11cf",
+    "CLIENTS_MODERN_TRADE.csv": "e472e92f08294d97161fea7565e6bdba26174d54dd274be4579d9c4d076de7c4",
+    "IMAGES.csv": "857bf8202e6e00ee7e128b359f5dd6d40aa21272898a67ae28eac0c56a2fe9ff",
+    "SAHAFA.csv": "5dedfb1f7760878129510eb3b51bed4af3ed7f114fbec4016c743b6100d0deca",
+    "TABLE DE CORRESPONDANCE V2.csv": "cbe4469dff71148910bf886db9fb6044339d872b0371285cfe0281e8cc99a004"
+  }
+}

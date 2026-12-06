@@ -1,0 +1,98 @@
+[
+  {
+    "agency": "RABAT",
+    "region": "Rabat-Zaer"
+  },
+  {
+    "agency": "SALE",
+    "region": "Rabat-Zaer"
+  },
+  {
+    "agency": "TEMARA",
+    "region": "Rabat-Zaer"
+  },
+  {
+    "agency": "KENITRA",
+    "region": "Rabat-Zaer"
+  },
+  {
+    "agency": "CASABLANCA",
+    "region": "Grand Casa"
+  },
+  {
+    "agency": "EL JADIDA",
+    "region": "Grand Casa"
+  },
+  {
+    "agency": "SETTAT",
+    "region": "Grand Casa"
+  },
+  {
+    "agency": "KHOURIBGA",
+    "region": "Grand Casa"
+  },
+  {
+    "agency": "MOHAMEDIA",
+    "region": "Grand Casa"
+  },
+  {
+    "agency": "MARRAKECH",
+    "region": "Sud"
+  },
+  {
+    "agency": "AGADIR",
+    "region": "Sud"
+  },
+  {
+    "agency": "SAFI",
+    "region": "Sud"
+  },
+  {
+    "agency": "BENI MELLAL",
+    "region": "Sud"
+  },
+  {
+    "agency": "LAAYOUNE",
+    "region": "Sud"
+  },
+  {
+    "agency": "ZONE SUD",
+    "region": "Sud"
+  },
+  {
+    "agency": "OUAZAZATE",
+    "region": "Sud"
+  },
+  {
+    "agency": "TANGER",
+    "region": "Nord"
+  },
+  {
+    "agency": "TETOUAN",
+    "region": "Nord"
+  },
+  {
+    "agency": "OUJDA",
+    "region": "Nord"
+  },
+  {
+    "agency": "NADOR",
+    "region": "Nord"
+  },
+  {
+    "agency": "TAZA",
+    "region": "Nord"
+  },
+  {
+    "agency": "MEKNES",
+    "region": "Nord"
+  },
+  {
+    "agency": "FES",
+    "region": "Nord"
+  },
+  {
+    "agency": "KHEMISSET",
+    "region": "Nord"
+  }
+]

@@ -1,0 +1,41 @@
+table CLIENTS_MODERN_TRADE
+	lineageTag: f8023479-25a3-4216-8c9a-0d342c8a1a0d
+
+	column CODE_SAHAFA
+		dataType: string
+		lineageTag: 4b74e991-7a40-449a-beef-7c11f62f44f2
+		summarizeBy: none
+		sourceColumn: CODE_SAHAFA
+
+		annotation SummarizationSetBy = Automatic
+
+	column CLIENT
+		dataType: string
+		lineageTag: b0457cb4-ddad-4a34-9b80-007882beb3d1
+		summarizeBy: none
+		sourceColumn: CLIENT
+
+		annotation SummarizationSetBy = Automatic
+
+	column MODERN_TRADE
+		dataType: string
+		lineageTag: 5cdfcb9c-295c-45fa-920d-b2f178ed2c72
+		summarizeBy: none
+		sourceColumn: MODERN_TRADE
+
+		annotation SummarizationSetBy = Automatic
+
+	partition CLIENTS_MODERN_TRADE = m
+		mode: import
+		source = ```
+			let
+			    Payload = Text.Combine({"fdS9agJBFIbhWxm2Vphz5r9MjKUEYikWS7IQMUYY1/uPXXZd5q0PHzzFvHM4dG/b3ft6Y62VbtW93Ou19uZjGPvTj1mb19r/fn6bxak7ribL8jjv75fLaTT78VqH2/9Sn0+zpaTHeTN89dXs+noexsnSPZ9mSw1trUetc21tQK2Xtjai1pe2NqE2pLY2ozaGtragNjl4CRa5WdpcEfTm0vaKIrgkADsCiw0A9gQWcQAOBBal1iKCFWKThGAHtUlGsIfcpCA4QG9qERwhOBUERyhOFcEJklOH4AzNqUdwgeiWn910qhai00hgtRCdJgKrQHSaEawQ3fJ9z6YOonN2CT7+AQ=="}),
+			    Rows = Json.Document(Binary.Decompress(Binary.FromText(Payload, BinaryEncoding.Base64), Compression.Deflate)),
+			    Source = Table.FromRows(Rows, {"CODE_SAHAFA", "CLIENT", "MODERN_TRADE"}),
+			    Typed = Table.TransformColumnTypes(Source, {{"CODE_SAHAFA", type text}, {"CLIENT", type text}, {"MODERN_TRADE", type text}}, "en-US")
+			in
+			    Typed
+			```
+
+	annotation PBI_ResultType = Table
+

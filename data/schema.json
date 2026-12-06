@@ -1,0 +1,254 @@
+{
+  "BUDGET_2026": [
+    {
+      "name": "CATEGORIE",
+      "type": "string"
+    },
+    {
+      "name": "ORIGINE",
+      "type": "string"
+    },
+    {
+      "name": "MOIS",
+      "type": "string"
+    },
+    {
+      "name": "NUMERO_DU_MOIS",
+      "type": "double"
+    },
+    {
+      "name": "BUDGET",
+      "type": "double"
+    }
+  ],
+  "BUDGET_MODERN_TRADE": [
+    {
+      "name": "MODERN_TRADE",
+      "type": "string"
+    },
+    {
+      "name": "MOIS",
+      "type": "string"
+    },
+    {
+      "name": "BUDGET",
+      "type": "double"
+    },
+    {
+      "name": "NUMERO_DU_MOIS",
+      "type": "int64"
+    }
+  ],
+  "CA_2025": [
+    {
+      "name": "MOIS",
+      "type": "string"
+    },
+    {
+      "name": "CATEGORIE",
+      "type": "string"
+    },
+    {
+      "name": "ORIGINE",
+      "type": "string"
+    },
+    {
+      "name": "CA",
+      "type": "double"
+    }
+  ],
+  "CA_MODERN_TRADE": [
+    {
+      "name": "MODERN_TRADE",
+      "type": "string"
+    },
+    {
+      "name": "MOIS",
+      "type": "string"
+    },
+    {
+      "name": "CA",
+      "type": "double"
+    },
+    {
+      "name": "NUMERO_DU_MOIS",
+      "type": "double"
+    }
+  ],
+  "CLIENTS_MODERN_TRADE": [
+    {
+      "name": "CODE_SAHAFA",
+      "type": "string"
+    },
+    {
+      "name": "CLIENT",
+      "type": "string"
+    },
+    {
+      "name": "MODERN_TRADE",
+      "type": "string"
+    }
+  ],
+  "IMAGES": [
+    {
+      "name": "IMAGE",
+      "type": "string"
+    },
+    {
+      "name": "TITRE",
+      "type": "string"
+    },
+    {
+      "name": "CATEGORIE",
+      "type": "string"
+    },
+    {
+      "name": "ORIGINE",
+      "type": "string"
+    }
+  ],
+  "SAHAFA": [
+    {
+      "name": "date_piece",
+      "type": "dateTime"
+    },
+    {
+      "name": "date_ramassage",
+      "type": "dateTime"
+    },
+    {
+      "name": "type_piece",
+      "type": "string"
+    },
+    {
+      "name": "comptabilisation",
+      "type": "string"
+    },
+    {
+      "name": "code_societe",
+      "type": "string"
+    },
+    {
+      "name": "num_piece",
+      "type": "string"
+    },
+    {
+      "name": "code_agence",
+      "type": "string"
+    },
+    {
+      "name": "agence",
+      "type": "string"
+    },
+    {
+      "name": "code_client",
+      "type": "string"
+    },
+    {
+      "name": "client",
+      "type": "string"
+    },
+    {
+      "name": "type_facturation",
+      "type": "string"
+    },
+    {
+      "name": "type_produit",
+      "type": "string"
+    },
+    {
+      "name": "titre_parent",
+      "type": "string"
+    },
+    {
+      "name": "code_produit",
+      "type": "string"
+    },
+    {
+      "name": "libelleProduit",
+      "type": "string"
+    },
+    {
+      "name": "num_edition",
+      "type": "string"
+    },
+    {
+      "name": "fourni",
+      "type": "double"
+    },
+    {
+      "name": "invendu",
+      "type": "double"
+    },
+    {
+      "name": "prix_unitaire",
+      "type": "double"
+    },
+    {
+      "name": "montant_brut",
+      "type": "double"
+    },
+    {
+      "name": "montant_net",
+      "type": "double"
+    },
+    {
+      "name": "remise_vente",
+      "type": "double"
+    },
+    {
+      "name": "TITRE",
+      "type": "string"
+    },
+    {
+      "name": "Segment",
+      "type": "string"
+    },
+    {
+      "name": "Modern_trade",
+      "type": "string"
+    },
+    {
+      "name": "REGION",
+      "type": "string"
+    },
+    {
+      "name": "VENTES",
+      "type": "double"
+    },
+    {
+      "name": "ORIGINE",
+      "type": "string"
+    },
+    {
+      "name": "Mois_Num",
+      "type": "int64"
+    },
+    {
+      "name": "STATUT_CLIENT",
+      "type": "string"
+    }
+  ],
+  "TABLE DE CORRESPONDANCE V2": [
+    {
+      "name": "TITRE",
+      "type": "string"
+    },
+    {
+      "name": "CODE_TITRE",
+      "type": "string"
+    },
+    {
+      "name": "TITRE_2",
+      "type": "string"
+    },
+    {
+      "name": "CATEGORIE",
+      "type": "string"
+    },
+    {
+      "name": "ORIGINE",
+      "type": "string"
+    }
+  ]
+}

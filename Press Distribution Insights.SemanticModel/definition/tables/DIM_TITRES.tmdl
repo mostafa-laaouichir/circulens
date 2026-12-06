@@ -1,0 +1,20 @@
+table DIM_TITRES
+	lineageTag: 8345566b-4f29-4467-93fe-7a93bfb311eb
+
+	column TITRE
+		dataType: string
+		lineageTag: c82952c4-2453-4241-a083-b7e9b77aead1
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: SAHAFA[TITRE]
+
+	column 'IMAGE URL' = LOOKUPVALUE(IMAGES[IMAGE], IMAGES[TITRE], DIM_TITRES[TITRE])
+		dataType: string
+		lineageTag: 4d75cf0b-ab64-413e-8240-ee73e7338a4b
+		dataCategory: ImageUrl
+		summarizeBy: none
+
+	partition DIM_TITRES = calculated
+		mode: import
+		source = FILTER(DISTINCT(SAHAFA[TITRE]), NOT ISBLANK(SAHAFA[TITRE]) && SAHAFA[TITRE] <> "")
+

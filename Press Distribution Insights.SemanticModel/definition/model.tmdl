@@ -1,0 +1,33 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["SAHAFA","TABLE DE CORRESPONDANCE V2","IMAGES","CLIENTS_MODERN_TRADE","CA_2025","BUDGET_2026","BUDGET_MODERN_TRADE","CA_MODERN_TRADE"]
+
+annotation PBI_ProTooling = ["DevMode","DaxQueryView_Desktop"]
+
+ref table SAHAFA
+ref table DateTableTemplate_c68a5ab7-60ca-4391-bf30-b6e90a18d58c
+ref table LocalDateTable_9c473c25-c7f3-431f-bd2f-7f5e90b2aa69
+ref table 'TABLE DE CORRESPONDANCE V2'
+ref table IMAGES
+ref table CLIENTS_MODERN_TRADE
+ref table CA_2025
+ref table BUDGET_2026
+ref table MESURES
+ref table CALENDRIER
+ref table LocalDateTable_f33556a7-d0dd-4652-af6f-a96f64334391
+ref table LocalDateTable_e9a1b476-ee44-461f-a852-07a5d7485a1c
+ref table BUDGET_MODERN_TRADE
+ref table Agences
+ref table CA_MODERN_TRADE
+ref table DIM_TITRES
+
+ref cultureInfo en-US
+

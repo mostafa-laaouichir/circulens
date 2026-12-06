@@ -1,0 +1,164 @@
+[
+  {
+    "title": "AL AHDATH MAGH",
+    "category": "Daily Newspapers",
+    "origin": "Domestic",
+    "code": "80216400"
+  },
+  {
+    "title": "AL AKHBAR",
+    "category": "Daily Newspapers",
+    "origin": "Domestic",
+    "code": "80223400"
+  },
+  {
+    "title": "AL ALAM",
+    "category": "Daily Newspapers",
+    "origin": "Domestic",
+    "code": "80201400"
+  },
+  {
+    "title": "AL BAYANE",
+    "category": "Daily Newspapers",
+    "origin": "Domestic",
+    "code": "80207400"
+  },
+  {
+    "title": "AL HARAKA",
+    "category": "Daily Newspapers",
+    "origin": "Domestic",
+    "code": "80214400"
+  },
+  {
+    "title": "AL ITIHAD ICHT",
+    "category": "Daily Newspapers",
+    "origin": "Domestic",
+    "code": "80205400"
+  },
+  {
+    "title": "ANNAHAR MAGH",
+    "category": "Daily Newspapers",
+    "origin": "Domestic",
+    "code": "80219400"
+  },
+  {
+    "title": "ASSABAH",
+    "category": "Daily Newspapers",
+    "origin": "Domestic",
+    "code": "80218400"
+  },
+  {
+    "title": "AUJOURD'HUI",
+    "category": "Daily Newspapers",
+    "origin": "Domestic",
+    "code": "80220400"
+  },
+  {
+    "title": "BAYANE AL YAOUM",
+    "category": "Daily Newspapers",
+    "origin": "Domestic",
+    "code": "80206400"
+  },
+  {
+    "title": "LE MATIN",
+    "category": "Daily Newspapers",
+    "origin": "Domestic",
+    "code": "80212400"
+  },
+  {
+    "title": "L'ECONOMISTE",
+    "category": "Daily Newspapers",
+    "origin": "Domestic",
+    "code": "80215400"
+  },
+  {
+    "title": "LES ECO",
+    "category": "Daily Newspapers",
+    "origin": "Domestic",
+    "code": "80221400"
+  },
+  {
+    "title": "LIBERATION",
+    "category": "Daily Newspapers",
+    "origin": "Domestic",
+    "code": "80209400"
+  },
+  {
+    "title": "L'OPINION",
+    "category": "Daily Newspapers",
+    "origin": "Domestic",
+    "code": "80203400"
+  },
+  {
+    "title": "RISSALAT AL OUMA",
+    "category": "Daily Newspapers",
+    "origin": "Domestic",
+    "code": "80208400"
+  },
+  {
+    "title": "SAHARA MAGHRIBIA",
+    "category": "Daily Newspapers",
+    "origin": "Domestic",
+    "code": "80211400"
+  },
+  {
+    "title": "FINANCIAL TIMES",
+    "category": "Daily Newspapers",
+    "origin": "International",
+    "code": "239680"
+  },
+  {
+    "title": "LES ECHOS",
+    "category": "Daily Newspapers",
+    "origin": "International",
+    "code": "104180"
+  },
+  {
+    "title": "LE FIGARO",
+    "category": "Daily Newspapers",
+    "origin": "International",
+    "code": "108120"
+  },
+  {
+    "title": "LE MONDE",
+    "category": "Daily Newspapers",
+    "origin": "International",
+    "code": "147280"
+  },
+  {
+    "title": "L'HUMANITE",
+    "category": "Daily Newspapers",
+    "origin": "International",
+    "code": "110180"
+  },
+  {
+    "title": "L'EQUIPE",
+    "category": "Daily Newspapers",
+    "origin": "International",
+    "code": "105080"
+  },
+  {
+    "title": "LE CANARD ENCHAINE",
+    "category": "Daily Newspapers",
+    "origin": "International",
+    "code": "708080"
+  },
+  {
+    "title": "LA CROIX",
+    "category": "Daily Newspapers",
+    "origin": "International",
+    "code": "140180"
+  },
+  {
+    "title": "INTERNATIONAL NEW YORK TIMES",
+    "category": "Daily Newspapers",
+    "origin": "International",
+    "code": "132180"
+  },
+  {
+    "title": "AUJOURD'HUI EN FRANCE",
+    "category": "Daily Newspapers",
+    "origin": "International",
+    "code": "123180"
+  }
+]

@@ -1,0 +1,67 @@
+table BUDGET_2026
+	lineageTag: 7ff4e7a3-b586-43f9-9a25-11580f6e5cfd
+
+	column CATEGORIE
+		dataType: string
+		lineageTag: 26fad13e-e713-4550-9c0d-7f05fe7bec21
+		summarizeBy: none
+		sourceColumn: CATEGORIE
+
+		annotation SummarizationSetBy = Automatic
+
+	column ORIGINE
+		dataType: string
+		lineageTag: 282046b4-7881-4c55-b574-8bdc95960285
+		summarizeBy: none
+		sourceColumn: ORIGINE
+
+		annotation SummarizationSetBy = Automatic
+
+	column MOIS
+		dataType: string
+		lineageTag: 7c34b292-8272-4545-8560-744492306e59
+		summarizeBy: none
+		sourceColumn: MOIS
+
+		annotation SummarizationSetBy = Automatic
+
+	column NUMERO_DU_MOIS
+		dataType: double
+		lineageTag: aa251ede-87d4-4bb3-a090-01d0bd2bada3
+		summarizeBy: sum
+		sourceColumn: NUMERO_DU_MOIS
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column BUDGET
+		dataType: double
+		formatString: 0
+		lineageTag: b3176c05-741b-4605-a869-23828a16af35
+		summarizeBy: sum
+		sourceColumn: BUDGET
+
+		annotation SummarizationSetBy = Automatic
+
+	column Date = DATE(2026, 'BUDGET_2026'[NUMERO_DU_MOIS] , 1)
+		formatString: Short Date
+		lineageTag: 3318a9a8-774a-40f2-b6f6-db5fd9b9668d
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition BUDGET_2026 = m
+		mode: import
+		source = ```
+			let
+			    Payload = Text.Combine({"jZTBagJBDIZfpew5hCSTmcwcBSm00PbQY/GwytAKusq6tvj2HWwVpZWd21w+vvyZJG9vzbRdrg53z/lrt223ud810Ew367wblovyfGy7fdsfGmAw51UNU5jBv9RDN+S+a4flpmtX16hGR5KQ3A30Qnif5/0PJhAccRIUqzRessrCUTGkceVT2y8+GnAloVNiVFfpO4OlL+Qjmo3LJtt+WViFSM6LQ6l0nTkl1eRRa3KVTniIidQn9Kk61RFT9oE9ShwXPe673EAA4xCCQ6s1nTgNRlT+qkq1KtUZGEVSud3xv6ofTsmbEKaKSZzs3/e7oYEIlpTZMNZ+1Rl0KYlTjDJue83bIa/nuW8gQYgUy6pprfEKVqeBDK0i4sti2BwpptJRskgovtJ5yWoULcsWK+b/efP5WykzBGNH5S7UnpQrWMWcCUYel07z4sQJmLFZQq7dvCu4SFPwSDKbfQM="}),
+			    Rows = Json.Document(Binary.Decompress(Binary.FromText(Payload, BinaryEncoding.Base64), Compression.Deflate)),
+			    Source = Table.FromRows(Rows, {"CATEGORIE", "ORIGINE", "MOIS", "NUMERO_DU_MOIS", "BUDGET"}),
+			    Typed = Table.TransformColumnTypes(Source, {{"CATEGORIE", type text}, {"ORIGINE", type text}, {"MOIS", type text}, {"NUMERO_DU_MOIS", type number}, {"BUDGET", type number}}, "en-US")
+			in
+			    Typed
+			```
+
+	annotation PBI_ResultType = Table
+
