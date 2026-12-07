@@ -1,0 +1,27 @@
+{
+  "classification": "synthetic customer identities, transactions, amounts and quantities; reference publication and agency labels retained",
+  "cutoff": "2026-10-03",
+  "priorYearCutoff": "2025-10-03",
+  "metrics": {
+    "revenueMad": 10043489.11,
+    "comparablePriorRevenueMad": 9455387.53,
+    "revenueGrowthPct": 6.219751,
+    "revenueIncreaseMad": 588101.58,
+    "copiesSupplied": 1289351,
+    "copiesSold": 864739,
+    "copiesUnsold": 424612,
+    "unsoldRatePct": 32.932227,
+    "currentMonthDaysCovered": 3,
+    "currentMonthRevenueMad": 113941.12,
+    "currentMonthFullBudgetMad": 1183265.12,
+    "currentMonthGapPct": -90.370618
+  },
+  "originRevenueMad": {
+    "Domestic": 6425348.07,
+    "International": 3618141.04
+  },
+  "sourcesSha256": {
+    "SAHAFA.csv": "5dedfb1f7760878129510eb3b51bed4af3ed7f114fbec4016c743b6100d0deca",
+    "BUDGET_2026.csv": "3dd34bb45953c3be2d68a7c1fd8b5ebe1351e78c1cda6716f9fa9ddf3d58107b"
+  }
+}

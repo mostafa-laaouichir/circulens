@@ -52,3 +52,45 @@ Gallery screenshots and PDF pages show default views. The interactive model also
 ## Limitations
 
 The demo contains 46,152 transactions and is not an 8-million-row performance benchmark. It does not include production orchestration, refresh scheduling, row-level security or Power BI Service deployment. Retained publication and agency names are reference labels; no affiliation or endorsement is implied.
+
+
+## Open the project
+
+1. Download and extract the project ZIP from [Releases](https://github.com/mostafa-laaouichir/press-distribution-insights/releases/latest), or clone the repository.
+2. Keep `Press Distribution Insights.pbip` beside its `.Report` and `.SemanticModel` folders.
+3. Open the PBIP in Power BI Desktop and select **Home > Refresh**.
+4. In Desktop edit mode, use **Ctrl+click** on navigation buttons. The custom HTML visuals contain their own metric and comparison controls.
+
+No original database, local extraction folder or credentials are required. The HTML Content visual and the original publication artwork URLs can require internet access in Power BI Desktop. The PDF and gallery are static snapshots of the demonstration.
+
+## Repository structure
+
+| Path | Contents |
+| --- | --- |
+| `Press Distribution Insights.pbip` | Power BI project entry point |
+| `Press Distribution Insights.Report/` | Six report pages, navigation and packaged custom visual |
+| `Press Distribution Insights.SemanticModel/` | TMDL model, embedded Import data and DAX |
+| `data/` | Synthetic CSVs, schema and retained publication/agency reference labels |
+| `scripts/generate_demo.py` | Reproducible synthetic data generator |
+| `scripts/validate_project.py` | Independent data, model and publication checks |
+| `sql/demo_pipeline.sql` | Illustrative BULK INSERT and SQL-cleaning workflow |
+| `docs/` | Dashboard gallery, PDF and methodology |
+| `checks/` | Recorded totals and model smoke test |
+
+## Reproduce the demonstration
+
+```bash
+python scripts/generate_demo.py
+python scripts/validate_project.py
+```
+
+Refresh Power BI after regenerating data. The default seed is **20261206**. A different seed changes the expected values. Local Power BI caches and ad hoc query workspaces are excluded from the publication package.
+
+This is a portfolio demonstration. It does not claim measured business impact, a production deployment or benchmarked refresh times. The original scale and SQL workflow describe the source implementation; they are distinct from this portable demo.
+
+Report and analysis by **Mostafa Laaouichir**.
+
+
+## Case-study evidence
+
+[Business findings](analysis.md) · [Actual relationship diagram](data-model.md) · [Read-only analysis script](../scripts/analyze_portfolio.py) · [Recorded findings](../checks/portfolio-insights.json)
