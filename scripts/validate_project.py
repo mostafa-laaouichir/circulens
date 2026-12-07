@@ -12,7 +12,7 @@ def main():
         assert hashlib.sha256(file.read_bytes()).hexdigest()==expected['files'][file.name]
         rows=list(csv.DictReader(file.open(encoding='utf-8',newline='')));tables[name]=rows
         assert len(rows)==expected['rows'][name]
-        text=(ROOT/'Press Distribution Insights.SemanticModel/definition/tables'/(name+'.tmdl')).read_text(encoding='utf-8-sig')
+        text=(ROOT/'CircuLens.SemanticModel/definition/tables'/(name+'.tmdl')).read_text(encoding='utf-8-sig')
         payload=re.search(r'Payload = Text.Combine\(\{([\s\S]*?)\}\)',text)[1]
         decoded=json.loads(zlib.decompress(base64.b64decode(''.join(re.findall(r'"([^"\n]+)"',payload))),-15))
         assert len(decoded)==len(rows)
@@ -35,8 +35,8 @@ def main():
     assert all(r['code_client'].startswith('DEMO-C') and r['num_piece'].startswith('DEMO-') and r['code_societe']=='DEMO' for r in rows)
     assert all(Decimal(r['montant_net'])==(Decimal(r['montant_brut'])*(1-Decimal(r['remise_vente']))).quantize(Decimal('.01')) or abs(Decimal(r['montant_net'])-Decimal(r['montant_brut'])*(1-Decimal(r['remise_vente'])))<=Decimal('.0051') for r in rows)
     for f in ROOT.rglob('*.tmdl'):assert 'Sql.Database(' not in f.read_text(encoding='utf-8-sig')
-    for f in (ROOT/'Press Distribution Insights.Report/definition').rglob('*.json'):json.loads(f.read_text(encoding='utf-8-sig'))
-    pages=list((ROOT/'Press Distribution Insights.Report/definition/pages').glob('*/page.json'));assert len(pages)==6
+    for f in (ROOT/'CircuLens.Report/definition').rglob('*.json'):json.loads(f.read_text(encoding='utf-8-sig'))
+    pages=list((ROOT/'CircuLens.Report/definition/pages').glob('*/page.json'));assert len(pages)==6
     result={'status':'passed','embeddedPayloadsMatchCsv':True,'independentDecimalTotals':totals,'retainedPublicationNames':len(products),'retainedAgencyNames':len(agencies),'syntheticCustomerKeys':240,'circulationArithmetic':'passed','liveSqlConnections':0,'reportPages':6}
     (ROOT/'checks/project-validation.json').write_text(json.dumps(result,indent=2)+'\n',encoding='utf-8')
     print(json.dumps(result,indent=2))

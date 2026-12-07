@@ -1,0 +1,60 @@
+table BUDGET_MODERN_TRADE
+	lineageTag: 38bd3b45-89af-421f-96e7-99875a0487e7
+
+	column MODERN_TRADE
+		dataType: string
+		lineageTag: d4ce1b8d-d072-49f8-bc49-4b00d7441995
+		summarizeBy: none
+		sourceColumn: MODERN_TRADE
+
+		annotation SummarizationSetBy = Automatic
+
+	column MOIS
+		dataType: string
+		lineageTag: ed4b72ae-76e7-42ae-bf71-fca369362e3c
+		summarizeBy: none
+		sourceColumn: MOIS
+
+		annotation SummarizationSetBy = Automatic
+
+	column BUDGET
+		dataType: double
+		lineageTag: 62178509-a06d-43f8-b9dd-dfa5d0bc72a9
+		summarizeBy: sum
+		sourceColumn: BUDGET
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column NUMERO_DU_MOIS
+		dataType: int64
+		formatString: 0
+		lineageTag: 30639dd6-54b2-45bd-9be8-5ba15f82fe6f
+		summarizeBy: sum
+		sourceColumn: NUMERO_DU_MOIS
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Date ''''''' = DATE(2026, BUDGET_MODERN_TRADE[NUMERO_DU_MOIS] , 1)
+		formatString: Short Date
+		lineageTag: 4111422e-a41d-41e2-85f5-be658e70555d
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition BUDGET_MODERN_TRADE = m
+		mode: import
+		source =
+				let
+				    Payload = Text.Combine({"bdTBbtswDAbgVwl8FghRoijxWGzYYcA2YDkGPbiZsBVLmsK1B+ztJ1lu7Mk6+fKBv2hSOp26h2m4Df3hexz750unus/9y9QPfztFjoOH4BQ+qlP3If7oh8OXfvgdx7ctYx2YAYs6Ttfr83g4jrch/qcIvWgQKazO/BSfhsUFrS0EUaYVunGCzkHA4urYjUOPNjdhWrmp8vlXQsQoEEjZVug7YuaQT2ZbiQtiEs/gF1THPbwO+etQHAGLolbcO9LGG0AsqI5bEFljLHhX0L679AOcQcfgRLl2b/M/Csbfyb6zXAWtCLgidhszvcR8Fm9SkOLmthTiySLYQnarMhMbnNfgqZh90iWflwwymKB8O2o2JqTfx1jMPusyN8VaA3Exu2FNP6e3MQ9CBwOEKjSntShGS6mWL2o3rkWl7Ui1xBRVJx7j6xivT3FIoT54ATZKWqFbaLUP6fZJK3bjiH3aFBsKrJO/ncdbYUROg063WbeC785RGlSaZGF17spM2mLQfnF17Nfbn3sbuV+XCjYfmxWSEzH5gmHzvdlUJAkMwS+wjv4Yz2tF1nN088lZIWskC4ILrKNX6FBryruQ4OM/"}),
+				    Rows = Json.Document(Binary.Decompress(Binary.FromText(Payload, BinaryEncoding.Base64), Compression.Deflate)),
+				    Source = Table.FromRows(Rows, {"MODERN_TRADE", "MOIS", "BUDGET", "NUMERO_DU_MOIS"}),
+				    Typed = Table.TransformColumnTypes(Source, {{"MODERN_TRADE", type text}, {"MOIS", type text}, {"BUDGET", type number}, {"NUMERO_DU_MOIS", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

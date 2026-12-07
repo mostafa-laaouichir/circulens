@@ -1,7 +1,6 @@
 {
   "nativeExport": "Power BI Desktop",
   "pages": 6,
-  "format": "960 x 540 pt, 16:9",
   "gallery": [
     "landing",
     "overview",
@@ -10,21 +9,8 @@
     "agencies",
     "modern-trade"
   ],
-  "pdfSha256": "d468af16e56a8499e2ac42c2a1f4b4380ecfa897e11bcab7dc00658727a5e6ca",
-  "data": "independently generated synthetic facts",
-  "visualInspection": "passed",
-  "pdfBytes": 2723976,
-  "photographMaxDimension": 2400,
-  "vectorTextPreserved": true,
-  "overviewTitle": "Top 5 customers",
-  "originalPublicationArtworkVisible": true,
-  "kpiMarkerAtActual": true,
-  "imageSha256": {
-    "agencies.png": "37154e866d1b1b1f5ba7d5fcb5d7f81381d8a0ee3210a3c7b30a501a8a5bd23f",
-    "customers.png": "8b6b49f1db0b9f9fa89cbdc04ec07db8413f5dec4e65deb6448438f03dd6317b",
-    "landing.png": "6d9a1f46bf3b4124f41f831083988f6eb529914301409a1f83f38e6c681605fa",
-    "modern-trade.png": "621b6b867dc15549083ee8446c9316ea9e14546e9d534cfedae5b3585212cb19",
-    "overview.png": "baa26435d815660bf99281ba8b0cc6a3a103ada30a55a52fada1766319c8675d",
-    "publications.png": "8d3d9ecc53cad93f8c3cd54aee3c7d7194b2f6b9959f4e3112b3b6128857268e"
-  }
+  "format": "960 x 540 pt, 16:9",
+  "pdfSha256": "87f1e1c90dae7c7f7d96897a4c55af3772d512dedcc751979e6efa0edb775ce9",
+  "brand": "CircuLens",
+  "visualInspection": "passed"
 }

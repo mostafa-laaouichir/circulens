@@ -1,0 +1,63 @@
+table IMAGES
+	isHidden
+	lineageTag: 7c27e1b0-00da-458b-b85c-2ec57d91c52f
+
+	column IMAGE
+		dataType: string
+		isHidden
+		lineageTag: 5d287bb2-505d-46ed-8367-2a98b05b46d8
+		summarizeBy: none
+		sourceColumn: IMAGE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column TITRE
+		dataType: string
+		isHidden
+		lineageTag: 7cbce592-51c5-468f-867d-e1e73878faf9
+		summarizeBy: none
+		sourceColumn: TITRE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column CATEGORIE
+		dataType: string
+		isHidden
+		lineageTag: 40e36820-a53e-44f4-9bee-174b7043ec16
+		summarizeBy: none
+		sourceColumn: CATEGORIE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column ORIGINE
+		dataType: string
+		isHidden
+		lineageTag: ad5dd753-1705-43b9-96ad-42d9265aacbd
+		summarizeBy: none
+		sourceColumn: ORIGINE
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition IMAGES = m
+		mode: import
+		source =
+				let
+				    Payload = Text.Combine({"tVbvb6JYFP1XTBO3XwafYEVtMpk8FSutQhd1t93JhFzwFZjCe8wDx+l/v5cfVpt0kmVTvxiFJ+fec8853K9fL8I8T7NrQhjv7KPnKGXbCDpCBqT4RVYp8yOIr2dRzO4hD8lCBMKFcIvfOykPLj5d0EWLzqd0PW8t6c0cL0whil9aFttnKaRMZsUlkbAsj/yLb5+OiPv9vgMxPIceyE4qWZZ1EiD7VPEFzxnPyS6NBWwzonU1jXRH5HBYibGIzvf0gH43H1OnIXAs0ohHgheQaShyQUDmJJDAt4wMtYHW63ZVpT/SRoN+f1CAffn5WR1oele/Uvv9GnlBlw1wGfflS5qzrZJ7vNsJshzwSMcXCYkSCFj25cdnvHNNre3oxl87fLPc5aZx/8/ty0PP4vu/cvpgSjlxV8p+aNOdEfyRVYWM6SO1jAalQByChGco2s9yIRG9oFkl3T5RFabqI3XY03V91NdHxznPqUPvaAOYREjh+6KTiEQJElnq6jBVN8V7OHS2dUmP+MTPElfTFVXVum6UpELm7siHoe6pV7p3nLa5Nud02jIn83WTfjkH7FipZFYw/q7O1FGhs9tuffyAalkUW2+q7+qxpauSN64qPUawiETwjHjE8wjNMvAgrJRd871a0TFtAgi772Int+Eu+q2RsEFVJXSxVBb2jX3ob3Nrb5zp5Xxjfnx7GqJWqTGGF+DMpbH7CGKXsLrPSrvopdYjtTdN/BSzBA1UWjgPWcLc+kLtJsLZvuQz+1ngLAwc4Nq0GgDUPbzT4zvB2NYGxsS27KW5Whs1s4vL46VGjWWscM3v0lAtVGq0J5P2UJ3YeM6tuVwYqxYiNoAqFMMh7sSRxySSh4n4JJHAgJxSZ44NB7mzz0neIZDrTi7te9Nqhljkeug/F7yVgK+U1XqI+JNwM0A6iQdckSAUzT1xnGOi5RZ0XWgRldgk6AD9G0oo87RGO3lJrYr4oGV+OObYpB/vsi7pAplFHHhBrLvGw5nrC4kxCjkrm3Tb2pAL1wP/OZBix7dtbVTPd2Za1JqY2PbaXBqr98szkTeUSiERiJvUiHoqM26BJTE/FFlRSVHRsYBKt3P7DNBP5GmI0O4sCkAK920gzMwb6tgfDHqYyRW56hXIS4E7xUkI2dbUOBPkkAz7VdgWjprvEuBR3p702vSVaUz5JbXMtXG+rqEKwx87vHXqL0zDPzfmfWPkcl9jPnCQW9yhQog4K1LK20Xx9tXcSaAEjDMZ+UomfRIH+DpQqj8pr/96ncKEWtSZtgxrMqem9f9KAsWXIvpVrhMYACzP3pZUtF59KjFUR5+GwEa61z8UQlsTxzYfzjSLARkMyDpkLj7WfRTyuQ6Gk5mY1tpwrDLb0f6W8Xfr0XbuzpIDh6qAwIDQaldBneC64jLuznD19pmLK4p+WICOawnOqTVzMKP+26C+/Qs="}),
+				    Rows = Json.Document(Binary.Decompress(Binary.FromText(Payload, BinaryEncoding.Base64), Compression.Deflate)),
+				    Source = Table.FromRows(Rows, {"IMAGE", "TITRE", "CATEGORIE", "ORIGINE"}),
+				    Typed = Table.TransformColumnTypes(Source, {{"IMAGE", type text}, {"TITRE", type text}, {"CATEGORIE", type text}, {"ORIGINE", type text}}, "en-US")
+				in
+				    Typed
+
+	changedProperty = IsHidden
+
+	annotation PBI_ResultType = Table
+

@@ -1,4 +1,4 @@
-# Press Distribution Insights — dashboard gallery
+# CircuLens — dashboard gallery
 
 [Executive summary](../README.md#executive-summary) · [Detailed findings](analysis.md) · [Technical methodology](methodology.md)
 

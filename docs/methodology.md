@@ -56,8 +56,8 @@ The demo contains 46,152 transactions and is not an 8-million-row performance be
 
 ## Open the project
 
-1. Download and extract the project ZIP from [Releases](https://github.com/mostafa-laaouichir/press-distribution-insights/releases/latest), or clone the repository.
-2. Keep `Press Distribution Insights.pbip` beside its `.Report` and `.SemanticModel` folders.
+1. Download and extract the project ZIP from [Releases](https://github.com/mostafa-laaouichir/circulens/releases/latest), or clone the repository.
+2. Keep `CircuLens.pbip` beside its `.Report` and `.SemanticModel` folders.
 3. Open the PBIP in Power BI Desktop and select **Home > Refresh**.
 4. In Desktop edit mode, use **Ctrl+click** on navigation buttons. The custom HTML visuals contain their own metric and comparison controls.
 
@@ -67,9 +67,9 @@ No original database, local extraction folder or credentials are required. The H
 
 | Path | Contents |
 | --- | --- |
-| `Press Distribution Insights.pbip` | Power BI project entry point |
-| `Press Distribution Insights.Report/` | Six report pages, navigation and packaged custom visual |
-| `Press Distribution Insights.SemanticModel/` | TMDL model, embedded Import data and DAX |
+| `CircuLens.pbip` | Power BI project entry point |
+| `CircuLens.Report/` | Six report pages, navigation and packaged custom visual |
+| `CircuLens.SemanticModel/` | TMDL model, embedded Import data and DAX |
 | `data/` | Synthetic CSVs, schema and retained publication/agency reference labels |
 | `scripts/generate_demo.py` | Reproducible synthetic data generator |
 | `scripts/validate_project.py` | Independent data, model and publication checks |

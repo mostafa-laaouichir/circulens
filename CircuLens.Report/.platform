@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "CircuLens"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "81a2d65b-cc41-4065-a2a3-6c82f30489a9"
+  }
+}

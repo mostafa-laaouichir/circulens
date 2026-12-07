@@ -75,7 +75,7 @@ def generate(seed=SEED):
 
 def write_project(seed=SEED):
     schema=json.loads((ROOT/'data/schema.json').read_text(encoding='utf-8'))
-    tables=generate(seed);model=ROOT/'Press Distribution Insights.SemanticModel/definition/tables'
+    tables=generate(seed);model=ROOT/'CircuLens.SemanticModel/definition/tables'
     for name,rows in tables.items():
         fields=[x['name'] for x in schema[name]]
         with (ROOT/'data'/(name+'.csv')).open('w',newline='',encoding='utf-8') as f:

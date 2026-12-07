@@ -1,0 +1,178 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 59.58659759718865
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 977.86846173972322,
+            "y": 684.00371823174908
+          },
+          "nodeIndex": "SAHAFA",
+          "nodeLineageTag": "539d8c32-7651-4e1e-addc-d26bcee9eb1c",
+          "size": {
+            "height": 441.42524223589396,
+            "width": 428.3524412719089
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 172.41677762892618,
+            "y": 841.04124458789147
+          },
+          "nodeIndex": "BUDGET_2026",
+          "nodeLineageTag": "7ff4e7a3-b586-43f9-9a25-11580f6e5cfd",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 8
+        },
+        {
+          "location": {
+            "x": 223.16644474214758,
+            "y": 1120.4631854001036
+          },
+          "nodeIndex": "CA_2025",
+          "nodeLineageTag": "b367b0d5-0aa4-4da8-9aa8-c66eb5b077e7",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 7
+        },
+        {
+          "location": {
+            "x": 355.86192559839606,
+            "y": 1387.2541579796118
+          },
+          "nodeIndex": "CLIENTS_MODERN_TRADE",
+          "nodeLineageTag": "f8023479-25a3-4216-8c9a-0d342c8a1a0d",
+          "size": {
+            "height": 159.77951871850041,
+            "width": 402.82869319203451
+          },
+          "zIndex": 6
+        },
+        {
+          "location": {
+            "x": 379.47740428124234,
+            "y": 469.501882107219
+          },
+          "nodeIndex": "IMAGES",
+          "nodeLineageTag": "7c27e1b0-00da-458b-b85c-2ec57d91c52f",
+          "size": {
+            "height": 176,
+            "width": 247.90353943934406
+          },
+          "zIndex": 9
+        },
+        {
+          "location": {
+            "x": 1420.927322826708,
+            "y": 159.21708889040212
+          },
+          "nodeIndex": "TABLE DE CORRESPONDANCE V2",
+          "nodeLineageTag": "247ca287-6be0-4fd1-bb56-9dc4992eabad",
+          "size": {
+            "height": 221.8484191189691,
+            "width": 373.03539439344013
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 2091.234150240889,
+            "y": 1186.4122186735592
+          },
+          "nodeIndex": "MESURES",
+          "nodeLineageTag": "8347136e-821e-4cab-899b-bf203878a731",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 11
+        },
+        {
+          "location": {
+            "x": 1604.1237783704366,
+            "y": 860.46912296702908
+          },
+          "nodeIndex": "CALENDRIER",
+          "nodeLineageTag": "011236eb-abb2-4576-8541-ecde1f061917",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 10
+        },
+        {
+          "location": {
+            "x": 2115.2554982107613,
+            "y": 894.88110576254326
+          },
+          "nodeIndex": "BUDGET_MODERN_TRADE",
+          "nodeLineageTag": "38bd3b45-89af-421f-96e7-99875a0487e7",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 982.39775066339371,
+            "y": 1339.039063348411
+          },
+          "nodeIndex": "Agences",
+          "nodeLineageTag": "7f8c32fb-35f5-43f7-b00d-47667d9ac0ed",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 5
+        },
+        {
+          "location": {
+            "x": 2040.347103962793,
+            "y": 1513.8772623104537
+          },
+          "nodeIndex": "CA_MODERN_TRADE",
+          "nodeLineageTag": "78b1cd35-5c51-4f82-b186-a3d9bad1d0dd",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 2226.8387205818353,
+            "y": 754.40244967349327
+          },
+          "nodeIndex": "DIM_TITRES",
+          "nodeLineageTag": "8345566b-4f29-4467-93fe-7a93bfb311eb",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Toutes les tables",
+      "zoomValue": 50.346892102823183,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Toutes les tables",
+  "defaultDiagram": "Toutes les tables"
+}

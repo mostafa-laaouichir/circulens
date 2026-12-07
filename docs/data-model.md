@@ -4,7 +4,7 @@
 
 ## Relationship diagram
 
-This diagram is derived from the existing [TMDL relationship definitions](../Press%20Distribution%20Insights.SemanticModel/definition/relationships.tmdl). It documents the implementation rather than proposing a different schema. Physical identifiers are retained so a reviewer can trace a relationship back to the model.
+This diagram is derived from the existing [TMDL relationship definitions](../CircuLens.SemanticModel/definition/relationships.tmdl). It documents the implementation rather than proposing a different schema. Physical identifiers are retained so a reviewer can trace a relationship back to the model.
 
 ```mermaid
 erDiagram
@@ -41,7 +41,7 @@ The diagram shows **12 business relationships**. **3 automatic date-support rela
 | `CA_MODERN_TRADE[MODERN_TRADE]` | `SAHAFA[Modern_trade]` | many → many | Both directions | Yes |
 | `SAHAFA[TITRE]` | `DIM_TITRES[TITRE]` | many → one | One direction | Yes |
 
-The ERD describes cardinality, not filter direction or query-time DAX behavior. The table above exposes bidirectional and inactive relationships explicitly. [Table and measure definitions](../Press%20Distribution%20Insights.SemanticModel/definition/tables) provide the remaining implementation detail.
+The ERD describes cardinality, not filter direction or query-time DAX behavior. The table above exposes bidirectional and inactive relationships explicitly. [Table and measure definitions](../CircuLens.SemanticModel/definition/tables) provide the remaining implementation detail.
 
 ## Grain, measures and initial checks
 

@@ -1,4 +1,4 @@
-# Press Distribution Insights — evidence and proposed tests
+# CircuLens — evidence and proposed tests
 
 [Executive summary](../README.md#executive-summary) · [Gallery](gallery.md) · [Technical methodology](methodology.md) · [Computed evidence](../checks/portfolio-insights.json)
 

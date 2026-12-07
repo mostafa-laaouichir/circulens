@@ -1,0 +1,221 @@
+cultureInfo en-US
+
+	linguisticMetadata =
+			{
+			  "Version": "2.0.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "sahafa.code_client": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "SAHAFA",
+			          "ConceptualProperty": "code_client"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Customer code": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "sahafa.origine": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "SAHAFA",
+			          "ConceptualProperty": "ORIGINE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Origin": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "sahafa.agence": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "SAHAFA",
+			          "ConceptualProperty": "agence"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Agency": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "sahafa.client": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "SAHAFA",
+			          "ConceptualProperty": "client"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Customer": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "mesures.ca_2025_même_période": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MESURES",
+			          "ConceptualProperty": "CA 2025 (même période)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Revenue 2025": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "mesures.var_ca_vs_ca_n1_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MESURES",
+			          "ConceptualProperty": "VAR CA vs CA N-1 (%)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Trend": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "mesures.ca_2025_cumulé_modern_trade": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MESURES",
+			          "ConceptualProperty": "CA_2025_cumulé_modern_trade"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Revenue 2025": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "mesures.var_ca_26_vs_ca_25_modern_trade_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MESURES",
+			          "ConceptualProperty": "VAR CA 26 VS CA 25 MODERN TRADE (%)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Trend": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "mesures.budget_cumulé_modern_trade": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MESURES",
+			          "ConceptualProperty": "Budget_cumulé_modern_trade"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Budget": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "mesures.var_ca_26_vs_budget_modern_trade_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MESURES",
+			          "ConceptualProperty": "VAR CA 26 VS BUDGET MODERN TRADE (%)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Trend'": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    }
+			  }
+			}
+		contentType: json
+
