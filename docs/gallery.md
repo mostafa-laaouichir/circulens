@@ -12,9 +12,9 @@
 
 ![Publication performance with daily sales, cumulative volumes and period comparisons](publications.png)
 
-### Customers
+### Customers — Comparison
 
-![Customer contribution, segment mix and comparable-period analysis](customers.png)
+![Customer comparison: revenue and units versus the same period in 2025](customers.png)
 
 ### Agencies
 

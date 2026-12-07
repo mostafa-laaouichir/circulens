@@ -10,7 +10,15 @@
     "modern-trade"
   ],
   "format": "960 x 540 pt, 16:9",
-  "pdfSha256": "87f1e1c90dae7c7f7d96897a4c55af3772d512dedcc751979e6efa0edb775ce9",
+  "pdfSha256": "97a3ffb0558f235a83769fd66b7141d986f22b694cd2e689f32107d22251e141",
   "brand": "CircuLens",
-  "visualInspection": "passed"
+  "visualInspection": "passed",
+  "customerPageView": "Comparison",
+  "otherPdfPagesPreserved": [
+    1,
+    2,
+    3,
+    5,
+    6
+  ]
 }
